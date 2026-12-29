@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a403393-lean
 
 Standalone zero-import Lean `4.37.1` structural theory for [OEIS A403393](https://oeis.org/A403393) and [OEIS A402740](https://oeis.org/A402740) ([google-deepmind/formal-conjectures#12841](https://github.com/google-deepmind/formal-conjectures/pull/12841)).
